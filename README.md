@@ -13,4 +13,6 @@
   <hr style="border: 0.5px solid #eee; width: 80%; margin: 30px 0;">
  
   <img src="https://count.getloli.com/get/@WeiErLiTeo?theme=asoul" />
+
+  <p style="margin-top: 12px;"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square" alt="License: MITNC-1.0" /></a></p>
 </div>
